@@ -1,6 +1,6 @@
 # Space Invaders
 
-Trabajo práctico final: un *shoot 'em up* de invasores escrito en C, que corre en **dos plataformas con el mismo código**:
+Trabajo práctico final
 
 - **PC (Linux)**: ventana gráfica con [Allegro 5](https://liballeg.org/), teclado, sonido y tabla de récords.
 - **Raspberry Pi**: display de LEDs de 16×16 y joystick (drivers de la cátedra), con sonido por SDL2.
